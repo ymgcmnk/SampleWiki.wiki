@@ -1,2 +1,6 @@
-* [home](https://github.com/ymgcmnk/SampleWiki/wiki)
-  * [page1](https://github.com/ymgcmnk/SampleWiki/wiki/page1)
+* [[Home]]
+* 📂 マニュアル
+    * [[ページ1|page1]]
+    * [[ページ2|page2]]
+* 📂 議事録
+    * [[2024-05-20の議事録]]
